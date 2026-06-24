@@ -6,6 +6,15 @@ terraform {
       version = "~> 5.0"
     }
   }
+
+  backend "s3" {
+    bucket         = "availableinv-tfstate-372806410594"
+    key            = "availableinv/terraform.tfstate"
+    region         = "us-east-1"
+    profile        = "aws-10"
+    dynamodb_table = "availableinv-tflock"
+    encrypt        = true
+  }
 }
 
 provider "aws" {
