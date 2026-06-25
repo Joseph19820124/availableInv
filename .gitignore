@@ -6,4 +6,4 @@ build/
 .terraform/
 *.tfstate
 *.tfstate.*
-.terraform.lock.hcl
+# .terraform.lock.hcl 应提交以锁定 provider 版本(保证可复现)
